@@ -1,6 +1,6 @@
 cask "alter" do
-  version "0.1.0"
-  sha256 "REPLACE_WITH_SHA256"
+  version "1.0.0"
+  sha256 "0e15684880c3d655aa6a2bfd3fba0fedf760e4834acdec9a93d712ec0a4091a1"
 
   url "https://github.com/muro/alter/releases/download/v#{version}/Alter-#{version}.zip"
   name "Alter"
