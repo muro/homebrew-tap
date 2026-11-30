@@ -1,6 +1,6 @@
 cask "yowah" do
-  version "1.0.0"
-  sha256 "REPLACE_WITH_SHA256"
+  version "1.1.0"
+  sha256 "5128a9f36b2c272b099a0bb3111abc5223c59ee1d62cefd9b1f2449c3ccd52f6"
 
   url "https://github.com/muro/yowah/releases/download/v#{version}/Yowah-#{version}.zip"
   name "Yowah"
