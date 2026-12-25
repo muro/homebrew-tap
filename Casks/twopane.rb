@@ -1,6 +1,6 @@
 cask "twopane" do
-  version "0.1,503"
-  sha256 "973ae9ff0aadfa155bd60ee8a19754ba0a9dc0ffe5edb682c661f2aa3973f6dd"
+  version "0.1.0,508"
+  sha256 "1e43a58797df1e0fa6d2f46e8c98b2c716b4b75a266d3a2e6810a4dfff330332"
 
   url "https://aidistillery.dev/twopane/TwoPane.zip"
   name "TwoPane"
